@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO page</title>
+    <style>
+         
+        body{
+            background:white;
+            color:black;
+            }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10px;
+             text-decoration: none;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+            gap: 20px;
+             text-decoration: none;
+        }
+        nav ul a{
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            list-style: none;
+            }
+            .hero{
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            gap: 40px;
+            padding: 80px 10%;
+            background:white;
+        }
+        .hero-text h1{
+            font-size: 60px;
+            font-weight: 300px;
+            letter-spacing: 8px;
+            line-height: 60px;
+            }
+            .portfolio{
+                padding: 60px 10%;
+            }
+            .grid{
+                display: grid;
+                grid-template-columns: 3, 1fr;
+                gap: 30px;
+            }
+            .grid img{
+                width: 300px;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 5px;
+                transition: 0.3s;
+                display: flex;
+            }
+            .grid img:hover{
+                transform: scale(1.05);
+            }
+            .hire{
+                text-align: center;
+                padding: 80px 10%;
+                background: url("Picture1.png");
+                color: rgb(94, 94, 212);
+                background-repeat: no-repeat;
+                background-size:cover;
+            }
+            .hire h1{
+                margin-bottom: 20px;
+            }
+            .hire button{
+                padding: 10px 25px;
+                border: 1px solid #333;
+                background: white;
+                cursor: pointer;
+            }
+            .hire button:hover{
+                color:white;
+                background: black;
+            }
+            .contact-section{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 10%;
+            color: white;
+        }
+        .contact-left{
+            color: gray;
+            letter-spacing: 2px;
+        }
+        .contact-left p{
+            font-size: 22px;
+            font-weight: bold;
+            margin: 25px;
+        }
+        .contact-center{
+            text-align: center;
+            align-items: center;
+        }
+        .contact-center h2{
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: rgb(43, 43, 75)
+
+        }
+        .contact-center button{
+            padding: 12px 30px;
+            border-color: rgb(138, 128, 128);
+            font-size: 16px;
+            cursor: pointer;
+            color:rgb(139, 127, 127);
+        }.contact-right h3{
+            color: black;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .contact-right p{
+            width: 250px;
+            color: gray;
+        }
+        .contact-center button:hover{
+            background: black;
+        }
+        
+        
+    </style>
+</head>
+<body>
+   <nav>
+        <h2>ABDEL HAMIID</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">services</a></li>
+            <li><a href="portfolio.html">portfolio</a></li>
+            <li><a href="contact.html">contact</a></li>
+        </ul>
+    </nav>
+    
+    <section class="hero">
+        <div class="hero-left">
+            <h1>PORTFOLIO</h1>
+        </div>
+
+        <div class="hero-content">
+            <img 
+            src="Picture5.png">
+        </div>
+        <div class="hero-right">
+            <h2>WEB DEVELOPEMENT IS A WAY OF CREATING SOFTWARE.</h2>
+            <p>i am a biginner in web developement am  in the process of learning how to create
+                clean and responsive websites HTML,CSS and basics of python
+                passionate about Software engineering and continouse learning.
+            </p>
+        </div>
+    </section>
+
+    <section class="portfolio">
+        <div class="grid">
+            <img
+            src="4.png">
+              <img
+            src="5.png">
+              <img
+            src="6.png">
+              <img
+            src="H (2).png">
+              <img
+            src="H.png">
+              <img
+            src="HAMIID.png">
+              <img
+            src="Picture1.png"> 
+             <img
+            src="Picture5.png">  
+            <img
+            src="IMG-20260302-WA0052.jpg">
+        </div>
+    </section>
+
+    <section class="hire">
+<h1>HIRE ME FOR YOUR NEXT <br>
+PROJECT</h1>
+<button>Contact Me</button>
+    </section>
+<section class="contact-section">
+    <div class="contact-left">
+        <h3>PHONE</h3>
+        <p>677191259</p>
+
+        <h4>EMAIL</h4>
+        <p>hamiidabdel4@gmail.com</p>
+    </div>
+
+    
+<div class="contact-center">
+    <h2>INTERESTED <br>IN MY<br> SERVICES?</h2>
+    <button>contact Me</button>
+</div>
+<div class="contact-right">
+    <h3>Abdel Hamiid</h3>
+    <p>biginner software developer
+        learning HTML,CSS and python
+    </p>
+</div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,253 @@
+style>    
+    *{    
+      margin:0;    
+      padding:0;    
+      box-sizing:border-box;    
+      font-family: Arial, sans-serif;    
+    }    html{    
+  scroll-behavior:smooth;    
+}  
+.mini-cta{
+  display: flex;
+  height: 100vh;
+  
+} 
+.left{
+  width: 50%;
+      background: url("1773585013386.IMG_20260130_140929_965.jpg") center/
+      cover no-repeat;
+      position: relative;
+} 
+.right h1{
+  font-size: 60px;
+  color: #2c3e8f;
+  margin-bottom: 20px;
+
+}
+.right h4{
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.right p{
+  font-size: 15px;
+  line-height: 1.7;
+
+}
+.left::before{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgb(0,0,0,0.4);
+}
+.overlay-content{
+  position: relative;
+  margin-top: 50%;
+  margin-left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.overlay-content h2{
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+.overlay-content button{
+  padding: 12px 30px;
+  border: none;
+  background: white;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3;
+}
+.overlay-content button:hover{
+  background: #000;
+  color: white;
+
+}
+.right{
+  width: 50%;
+  padding: 80px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+body{  
+  color: rgb(34, 30, 30);  
+  background:white     
+}    
+
+a{    
+  text-decoration:none;    
+  color:inherit;    
+}    
+
+img{    
+  width:100%;    
+  display:block;    
+}    
+
+.container{    
+  width:90%;    
+  max-width:1200px;    
+  margin:auto;    
+}    
+
+/* NAVBAR */    
+header{    
+  position:absolute;    
+  top:0;    
+  left:0;    
+  width:100%;    
+  z-index:1000;    
+  padding:20px 0;    
+}
+img{
+  display: grid;
+  width: 300px;
+
+}    
+
+.navbar{    
+  display:flex;    
+  justify-content:space-between;    
+  align-items:center;    
+}    
+
+.logo{    
+  font-size:28px;    
+  font-weight:bold;    
+  letter-spacing:2px;    
+}    
+
+.nav-links{    
+  display:flex;    
+  list-style:none;    
+  gap:30px;    
+}    
+
+.nav-links a{    
+  color: #000;   
+  font-size:15px;    
+  transition:.3s;    
+}    
+
+.nav-links a:hover{    
+  color:#c8a96b;    
+}    
+
+/* HERO */    
+.hero{    
+  min-height:100vh;    
+    
+  display:flex;    
+  align-items:center;    
+}    
+
+.hero-content{    
+  max-width:650px;    
+  padding-top:80px;
+    
+}  
+.hero-content p{
+  font-size: 30px;
+}  
+.hero-section{
+  display: flex;
+  grid-template-columns: 2 1fr; 
+  gap: 40px;
+}
+    
+}    
+
+.hero h1{    
+  font-size:72px;    
+  line-height:1.1;    
+  margin-bottom:20px;    
+  font-weight:700;    
+}    
+
+.hero p{    
+  font-size:17px;    
+  color:black;    
+  max-width:580px;    
+  margin-bottom:30px;    
+} 
+.service-section{
+  display: flex;
+  justify-content: space-between;
+  grid-template-columns: 3 1fr;
+}  
+.service{
+  text-align: center;
+  font-size: 30px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.contact-section{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 10%;
+            color: white;
+        }
+        .contact-left{
+            color: gray;
+            letter-spacing: 2px;
+        }
+        .contact-left p{
+            font-size: 22px;
+            font-weight: bold;
+            margin: 25px;
+        }
+        .contact-center{
+            text-align: center;
+            align-items: center;
+        }
+        .contact-center h2{
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: rgb(43, 43, 75)
+
+        }
+        .contact-center button{
+            padding: 12px 30px;
+            border-color: rgb(138, 128, 128);
+            font-size: 16px;
+            cursor: pointer;
+            color:rgb(139, 127, 127);
+        }.contact-right h3{
+            color: black;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .contact-right p{
+            width: 250px;
+            color: gray;
+        }
+        .contact-center button:hover{
+            background: black;
+        }
+        .hire{
+                text-align: center;
+                padding: 80px 10%;
+                background: url("Picture1.png");
+                color: rgb(25, 25, 27);
+                background-repeat: no-repeat;
+                background-size:cover;
+            }
+            .hire h1{
+                margin-bottom: 20px;
+            }
+            .hire button{
+                padding: 10px 25px;
+                border: 1px solid #333;
+                background: white;
+                cursor: pointer;
+            }
+            .hire button:hover{
+                color:white;
+                background: black;
+            }
